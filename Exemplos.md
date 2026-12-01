@@ -4,3 +4,5 @@
 ![alt text](image-1.png)
 - Projetos em lista
 
+![alt text](image-2.png)
+- exemplo de como deve ficar na secção de "O que eu sei fazer"

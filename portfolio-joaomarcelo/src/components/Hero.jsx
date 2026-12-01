@@ -18,7 +18,6 @@ export function Hero() {
           id="hero-heading"
           className="mt-6 font-display text-4xl font-semibold tracking-tight text-text sm:text-6xl lg:text-[4rem] lg:leading-[1.08]"
         >
-          João Marcelo
           <span className="block text-text/90">Desenvolvedor Web</span>
         </h1>
 
@@ -27,18 +26,6 @@ export function Hero() {
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <a
-            href="#projetos"
-            className="rounded-lg border border-border bg-bg px-5 py-2.5 text-sm font-medium text-text transition-colors hover:border-muted hover:bg-surface"
-          >
-            Ver projetos
-          </a>
-          <a
-            href="#contato"
-            className="rounded-lg bg-text px-5 py-2.5 text-sm font-semibold text-bg transition-opacity hover:opacity-90"
-          >
-            Entrar em contato
-          </a>
         </div>
       </div>
 
